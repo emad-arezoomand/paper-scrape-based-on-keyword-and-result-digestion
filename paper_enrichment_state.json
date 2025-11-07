@@ -1,0 +1,8 @@
+{
+  "processed_indices": [],
+  "failed_indices": {
+    "1": "failed: 'NoneType' object has no attribute 'get'",
+    "0": "failed: 'NoneType' object has no attribute 'get'"
+  },
+  "last_index": 0
+}
